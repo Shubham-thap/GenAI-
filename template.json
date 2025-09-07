@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length_input",
+        "paper_input",
+        "style_input"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\nsummarize the paper titled\"{paper_input}\"with following specification:\nExplanation Style:{style_input}\nExplanation Length:{length_input}\n1.Mathematical Details:Include mathematical equations if present\n2.Analogies:Use relatable analogies\nIf certain infomation not available in paper, respond with :\"Insufficient Info\" instead of guessing\n",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}
